@@ -54,13 +54,13 @@ export function SiteFooter() {
           as="h2"
           id="contact-title"
           className={`t-display ${styles.title}`}
-          lines={['Let’s build something', <em key="c" className="text-color-accent">considered.</em>]}
+          lines={['Let’s see what we can', <em key="c" className="text-color-accent">make.</em>]}
         />
         <div className={`grid ${styles.grid}`}>
           <div style={col('1 / 8')}>
             <p className="t-body">Open to UI/UX Designer and Front-end Developer roles. Email is the fastest way to reach me.</p>
             <div className={styles.email}>
-              <a className={`link ${styles.emailLink}`} href={`mailto:${site.email}`}>{site.email}</a>
+              <a className={`link ${styles.emailLink}`} href={`mailto:see what we can${site.email}`}>{site.email}</a>
               <CopyEmail />
             </div>
           </div>
@@ -83,7 +83,7 @@ export function SiteFooter() {
             <BrandMark tone="mono" />
             © {new Date().getFullYear()} {site.name}
           </span>
-          <span className="t-label">Designed and built by hand (of course not!) — no templates were harmed in the making of this site</span>
+          <span className="t-label">No templates were harmed in the making of this site.</span>
         </div>
       </div>
     </footer>
